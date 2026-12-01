@@ -18,6 +18,14 @@ Each project gets its own folder containing the FreeCAD source and its exports:
 `.FCStd` is the source of truth. The `.stl` / `.3mf` files are exports for printing —
 they're committed so a model can be printed without opening FreeCAD.
 
+Some projects deviate a little from this:
+
+- Multi-part models export one `.stl` per part, suffixed with the part name
+  (e.g. `RFAntennaSaver-Clip.stl`).
+- Projects built from artwork or reference material also keep those inputs next
+  to the model: source SVGs, preview renders, screenshots, and a short Markdown
+  guide on how the model was built (e.g. `TheNish/`).
+
 ## Notes
 
 - `.FCBak` files are FreeCAD's automatic backups and are not tracked.
